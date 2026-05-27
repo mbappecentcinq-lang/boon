@@ -1,5 +1,5 @@
 applications:
-  v2ray-xhttp:
+  app:
     type: 'nodejs:20'
     hooks:
       build: |
@@ -18,7 +18,7 @@ applications:
 routes:
   "https://{default}/":
     type: upstream
-    upstream: "v2ray-xhttp:http"
+    upstream: "app:http"
 
   "http://{default}/":
     type: redirect
